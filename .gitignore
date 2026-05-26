@@ -3,6 +3,9 @@
 # Local brainstorming and visual companion artifacts
 .superpowers/
 
+# Git worktrees
+.worktrees/
+
 # Dependencies
 node_modules/
 
