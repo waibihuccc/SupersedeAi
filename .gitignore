@@ -1,0 +1,23 @@
+.DS_Store
+
+# Local brainstorming and visual companion artifacts
+.superpowers/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+.netlify/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
