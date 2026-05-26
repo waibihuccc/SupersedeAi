@@ -1,3 +1,4 @@
+import { BookingForm } from './components/BookingForm';
 import { DiagnosisSection } from './components/DiagnosisSection';
 import { Hero } from './components/Hero';
 import { MethodSection } from './components/MethodSection';
@@ -17,6 +18,7 @@ export default function App() {
         <MethodSection />
         <SalesUseCase />
         <ServicesSection />
+        <BookingForm />
       </main>
     </div>
   );
